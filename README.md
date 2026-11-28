@@ -1,16 +1,33 @@
-## Hi there 👋
+# Behrooz Afra, EIT
 
-<!--
-**afrabehrooz/afrabehrooz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Design · Data Analytics · Engineering Simulation
 
-Here are some ideas to get you started:
+Calgary, Alberta, Canada | [LinkedIn](https://www.linkedin.com/in/behrooz-afra-eit/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work across mechanical design, computational engineering and data analysis, with experience in CAD, fluid mechanics, numerical simulation, manufacturing and experimental data acquisition.
+
+## Professional portfolios
+
+| Portfolio | Areas of work |
+| :--- | :--- |
+| [Mechanical Engineering](https://afrabehrooz.github.io/engineering-portfolio/) | CAD assemblies, mechanisms, tooling, CFD and manufacturing |
+| [Data Analytics](https://afrabehrooz.github.io/data-analytics-portfolio/) | Python, SQL, data preparation, visualization and analytical projects |
+
+## Selected projects
+
+- [Mechanical engineering portfolio](https://github.com/afrabehrooz/engineering-portfolio): Design and simulation work, including airfoil and mechanism concepts.
+- [Data analytics portfolio](https://github.com/afrabehrooz/data-analytics-portfolio): Five projects covering data analysis and visualization.
+- [KidCurator AI](https://github.com/afrabehrooz/kidcurator-ai-v2): An educational web application prototype using PHP, MySQL and Gemini.
+
+## Technical skills
+
+| Area | Tools and methods |
+| :--- | :--- |
+| Mechanical design | SolidWorks, CAD, engineering drawings, tooling |
+| Simulation | OpenFOAM, CFD, numerical methods, Fortran, C++ |
+| Data analytics | Python, SQL, Excel, data visualization |
+| Testing and manufacturing | Data acquisition, instrumentation, quality control |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/behrooz-afra-eit/) · [Engineering portfolio](https://afrabehrooz.github.io/engineering-portfolio/) · [Data analytics portfolio](https://afrabehrooz.github.io/data-analytics-portfolio/)
