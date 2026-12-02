@@ -16,7 +16,7 @@ I work across mechanical design, computational engineering and data analysis, wi
 ## Selected projects
 
 - [Mechanical engineering portfolio](https://github.com/afrabehrooz/engineering-portfolio): Design and simulation work, including airfoil and mechanism concepts.
-- [Data analytics portfolio](https://github.com/afrabehrooz/data-analytics-portfolio): Five projects covering data analysis and visualization.
+- [Data analytics portfolio](https://github.com/afrabehrooz/data-analytics-portfolio): Nine projects covering data analysis, visualization and interactive dashboards.
 - [KidCurator AI](https://github.com/afrabehrooz/kidcurator-ai-v2): An educational web application prototype using PHP, MySQL and Gemini.
 
 ## Technical skills
